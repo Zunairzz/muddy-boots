@@ -1,0 +1,5 @@
+{"sessionId":"demo-gemini","startTime":"2026-11-06T08:00:00.000Z","messages":[
+{"id":"1","type":"user","timestamp":"2026-11-06T08:00:00.000Z","content":"pull a small local model"},
+{"id":"2","type":"gemini","timestamp":"2026-11-06T08:00:05.000Z","content":"","toolCalls":[
+{"id":"g1","name":"run_shell_command","args":{"command":"ollama pull qwen3:4b"},"status":"success","timestamp":"2026-11-06T08:00:06.000Z","result":[{"functionResponse":{"response":{"output":"success","exitCode":0}}}]},
+{"id":"g2","name":"run_shell_command","args":{"command":"npm i -g nope"},"status":"cancelled","timestamp":"2026-11-06T08:00:07.000Z"}]}]}

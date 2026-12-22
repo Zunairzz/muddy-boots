@@ -1,0 +1,39 @@
+{
+  "name": "muddy-boots",
+  "version": "0.1.0",
+  "description": "See what your coding agents left behind outside the repo: installs, services, files, pushes. Reads the session logs you already have.",
+  "type": "module",
+  "bin": {
+    "muddy-boots": "skills/muddy-boots/scripts/boots.mjs"
+  },
+  "files": [
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test test/boots.test.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "agent-skills",
+    "cleanup",
+    "cli"
+  ],
+  "author": "Zunair Sarwar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zunairzz/muddy-boots.git"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
